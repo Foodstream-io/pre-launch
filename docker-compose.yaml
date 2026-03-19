@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./waitlist.db:/app/waitlist.db
+    restart: unless-stopped

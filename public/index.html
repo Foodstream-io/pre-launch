@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodstream.tv — Coming Soon</title>
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <main class="hero">
+
+    <div class="content">
+
+      <div class="brand fade-in" style="--delay: 0s">
+        <img src="/logo.png" alt="Foodstream logo" class="logo" />
+        <span class="brand-name">foodstream<span class="tld">.tv</span></span>
+      </div>
+
+      <h1 class="headline fade-in" style="--delay: 0.15s">
+        Cook live.<br />
+        Learn from the<br />
+        <em>best chefs.</em>
+      </h1>
+
+      <p class="subline fade-in" style="--delay: 0.3s">
+        Live cooking sessions, private masterclasses,<br />
+        and a community that eats together.
+      </p>
+
+      <div class="form-wrap fade-in" style="--delay: 0.45s">
+        <p class="form-label">Get early access</p>
+        <form id="waitlist-form">
+          <div class="input-row">
+            <input
+              type="email"
+              id="email"
+              placeholder="your@email.com"
+              autocomplete="email"
+              required
+            />
+            <button type="submit">
+              <span class="btn-text">Notify me</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <p class="form-message" id="form-message"></p>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="visual fade-in" style="--delay: 0.2s" aria-hidden="true">
+      <div class="orb orb-main"></div>
+      <div class="orb orb-sm"></div>
+      <div class="orb orb-xs"></div>
+      <div class="tag tag-1">
+        <span class="dot"></span>Live now
+      </div>
+      <div class="tag tag-2">
+        <span class="dot dot-green"></span>427 watching
+      </div>
+      <div class="tag tag-3">🍝 Pasta masterclass</div>
+    </div>
+
+  </main>
+
+  <footer class="footer fade-in" style="--delay: 0.7s">
+    <p>© 2026 Foodstream.tv — A new way to cook together.</p>
+  </footer>
+
+  <script src="/main.js"></script>
+</body>
+</html>
